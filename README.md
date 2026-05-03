@@ -1,4 +1,5 @@
-# main.py
+# Проект
+main.py
 import sys
 import json
 from dataclasses import dataclass, asdict
